@@ -1,0 +1,4 @@
+[04/May/2026:17:45:43 +0200] [upstream] Upstream starting: /usr/alwaysdata/apache/latest/bin/apache -f /home/gukten-karim-sae105/admin/config/apache/apache.conf -D FOREGROUND (env: {'HOME': '/home/gukten-karim-sae105', 'LANG': 'en_US.UTF-8', 'LC_ALL': 'en_US.UTF-8', 'PATH': '/home/gukten-karim-sae105/.local/bin:/home/gukten-karim-sae105/.local/share/gem/ruby/3.4.0/bin:/home/gukten-karim-sae105/.gem/ruby/3.4.0/bin:/home/gukten-karim-sae105/.composer/vendor/bin:/home/gukten-karim-sae105/.npm-packages/bin:/usr/local/bin:/usr/bin:/bin', 'TMPDIR': '/home/gukten-karim-sae105/admin/tmp', 'APACHE_ROOT': '/usr/alwaysdata/apache/latest'}, cwd: /home/gukten-karim-sae105/)
+[04/May/2026:17:45:43 +0200] [upstream] Upstream started PID: 3242928
+[04/May/2026:18:16:08 +0200] [upstream] [3242928] SIGTERM sent to upstream
+[04/May/2026:18:16:08 +0200] [upstream] [3242928] Upstream stopped (reason: idle)
